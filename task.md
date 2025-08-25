@@ -3256,8 +3256,7 @@ interface FilterState {
 
 ```typescript
 // src/components/expenses/expense-search.tsx
-- タイトル・説明での検索
-- リアルタイム検索
+-タイトル・説明での検索 - リアルタイム検索;
 ```
 
 #### 完了条件
